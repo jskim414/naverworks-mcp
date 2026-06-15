@@ -65,8 +65,8 @@ Claude Code, Codex CLI 등 MCP를 지원하는 클라이언트에서 NAVER WORKS
 ## 2. 설치 및 빌드
 
 ```bash
-git clone <YOUR_REPO_URL>
-cd naverworks-mcp-build
+git clone https://github.com/jskim414/naverworks-mcp.git
+cd naverworks-mcp
 
 npm install
 npm run build      # TypeScript → dist/ 컴파일
@@ -266,3 +266,9 @@ MCP 클라이언트에서 아래 흐름으로 인증합니다. 인증이 끝나�
 - Validation: `zod`
 - Test: `vitest`
 - Transport: MCP stdio
+
+---
+
+## 라이선스
+
+[MIT License](./LICENSE)
